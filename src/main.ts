@@ -40,6 +40,6 @@ async function bootstrap() {
 
   setupSwagger(app);
   // Iniciar la aplicación
-  await app.listen(parseInt(process.env.PORT || '3000'));
+  await app.listen(parseInt(process.env.PORT || '3001'));
 }
 bootstrap();

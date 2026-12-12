@@ -74,7 +74,8 @@ export class ProductService {
       .leftJoinAndSelect('product.category', 'category')
       .where('empresa.id_empresa = :id_empresa', {
         id_empresa: user.id_empresa,
-      });
+      })
+      .orderBy('product.id_product', 'DESC');
 
     if (name) {
       query.andWhere('product.name ILIKE :name', {

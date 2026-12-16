@@ -15,6 +15,7 @@ import { SaleDetailModule } from './sale-detail/sale-detail.module';
 import { CajaModule } from './caja/caja.module';
 import { ThrottlerModule, ThrottlerGuard } from '@nestjs/throttler';
 import { APP_GUARD } from '@nestjs/core';
+import { AppointmentsModule } from './appointments/appointments.module';
 
 dotenv.config();
 
@@ -54,6 +55,7 @@ dotenv.config();
     SaleModule,
     SaleDetailModule,
     CajaModule,
+    AppointmentsModule,
   ],
   controllers: [],
   providers: [{ provide: APP_GUARD, useClass: ThrottlerGuard }],

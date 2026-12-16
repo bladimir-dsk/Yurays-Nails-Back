@@ -10,6 +10,7 @@ import {
   OneToMany,
   PrimaryGeneratedColumn,
 } from 'typeorm';
+import { Appointment } from '@/appointments/entities/appointment.entity';
 
 @Entity('empresas')
 export class Empresa {
@@ -39,4 +40,7 @@ export class Empresa {
 
   @OneToMany(() => CajaDiaria, (caja) => caja.empresa)
   cajas: CajaDiaria[];
+
+  @OneToMany(() => Appointment, (appointment) => appointment.empresa)
+  appointments: Appointment[];
 }
